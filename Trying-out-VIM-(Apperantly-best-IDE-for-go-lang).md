@@ -1,0 +1,1 @@
+https://labs.signalsciences.com/setup-vim-for-golang-development
