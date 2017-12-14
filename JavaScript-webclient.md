@@ -1,4 +1,5 @@
-Using this template: https://github.com/airpair/T0021-airpair-angularjs-tutorial
+https://github.com/angular/angular-cli 
+
 
 
 
