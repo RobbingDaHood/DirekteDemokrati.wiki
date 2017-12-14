@@ -1,6 +1,6 @@
 https://github.com/angular/angular-cli 
 
-
+Got to this point: https://www.tutorialspoint.com/angular2/angular2_data_display.htm 
 
 
 
